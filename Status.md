@@ -4,4 +4,4 @@
 
 Scheme version:
 
-Firmware version:
+Firmware version: 3.0.1 stable
