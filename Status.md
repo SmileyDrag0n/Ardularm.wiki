@@ -1,6 +1,6 @@
 # ARDULARM CURRENT STATUS
 
-### Progect status: Focused on building
+### Progect status: Waiting for hardware build-up
 
 Scheme version: 3.0
 
